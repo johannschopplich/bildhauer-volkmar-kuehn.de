@@ -19,7 +19,7 @@
 
     &::before,
     &::after {
-      content: "";
+      content: '';
     }
 
     &::before {
@@ -30,7 +30,7 @@
       bottom: -8px;
     }
 
-    burger-menu[status="open"] & {
+    burger-menu[status='open'] & {
       background: transparent;
       border-color: transparent;
       transform: rotate(180deg);
@@ -72,8 +72,7 @@
           transform: translateY(0);
           opacity: 1;
           transition:
-            transform 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55)
-              calc(var(--delay, 0ms) + 100ms),
+            transform 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55) calc(var(--delay, 0ms) + 100ms),
             opacity 500ms ease calc(var(--delay, 0ms) + 200ms);
         }
       }
@@ -84,7 +83,7 @@
     width: 100%;
     display: block;
 
-    &[aria-current="page"] {
+    &[aria-current='page'] {
       color: var(--un-color-link);
       text-decoration-line: underline;
       text-decoration-style: solid;

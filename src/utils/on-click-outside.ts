@@ -1,18 +1,18 @@
-import { isIOS } from "./shared";
+import { isIOS } from './shared'
 
 export interface OnClickOutsideOptions {
   /**
    * List of elements that should not trigger the event.
    */
-  ignore?: string[];
+  ignore?: string[]
   /**
    * Whether the internal listener runs in the capturing phase.
    * @default true
    */
-  capture?: boolean;
+  capture?: boolean
 }
 
-let _iOSWorkaround = false;
+let _iOSWorkaround = false
 
 /**
  * Listens for clicks outside of `target` and returns a function that stops
@@ -23,61 +23,55 @@ export function onClickOutside(
   handler: (evt: PointerEvent) => void,
   options: OnClickOutsideOptions = {},
 ) {
-  const { ignore = [], capture = true } = options;
+  const { ignore = [], capture = true } = options
 
   // Fixes: https://github.com/vueuse/vueuse/issues/1520
   // How it works: https://stackoverflow.com/a/39712411
   if (isIOS && !_iOSWorkaround) {
-    _iOSWorkaround = true;
+    _iOSWorkaround = true
     for (const el of document.body.children) {
-      el.addEventListener("click", () => {});
+      el.addEventListener('click', () => {})
     }
   }
 
-  let shouldListen = true;
+  let shouldListen = true
 
   const shouldIgnore = (event: PointerEvent) => {
     return ignore.some((target) => {
       return Array.from(document.querySelectorAll(target)).some(
         (el) => el === event.target || event.composedPath().includes(el),
-      );
-    });
-  };
+      )
+    })
+  }
 
   const listener = (event: Event) => {
-    const _event = event as PointerEvent;
+    const _event = event as PointerEvent
 
-    if (
-      !target ||
-      target === _event.target ||
-      _event.composedPath().includes(target)
-    )
-      return;
+    if (!target || target === _event.target || _event.composedPath().includes(target)) return
 
-    if (_event.detail === 0) shouldListen = !shouldIgnore(_event);
+    if (_event.detail === 0) shouldListen = !shouldIgnore(_event)
 
     if (!shouldListen) {
-      shouldListen = true;
-      return;
+      shouldListen = true
+      return
     }
 
-    handler(_event);
-  };
+    handler(_event)
+  }
 
-  window.addEventListener("click", listener, { passive: true, capture });
+  window.addEventListener('click', listener, { passive: true, capture })
   window.addEventListener(
-    "pointerdown",
+    'pointerdown',
     (e) => {
-      if (target)
-        shouldListen = !e.composedPath().includes(target) && !shouldIgnore(e);
+      if (target) shouldListen = !e.composedPath().includes(target) && !shouldIgnore(e)
     },
     { passive: true },
-  );
+  )
 
   const stop = () => {
-    window.removeEventListener("click", listener, { capture });
-    window.removeEventListener("pointerdown", listener, { capture });
-  };
+    window.removeEventListener('click', listener, { capture })
+    window.removeEventListener('pointerdown', listener, { capture })
+  }
 
-  return stop;
+  return stop
 }

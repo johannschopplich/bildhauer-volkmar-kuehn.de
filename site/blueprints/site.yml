@@ -18,9 +18,9 @@ tabs:
               en: Listed Pages
             status: listed
             create: default
-            info: "/{{ page.slug }}"
+            info: '/{{ page.slug }}'
             image:
-              back: "#625240"
+              back: '#625240'
               cover: true
 
       - width: 1/2
@@ -32,9 +32,9 @@ tabs:
               en: Unlisted Pages
             status: unlisted
             create: default
-            info: "/{{ page.slug }}"
+            info: '/{{ page.slug }}'
             image:
-              back: "#625240"
+              back: '#625240'
               cover: true
           pageDrafts:
             type: pages
@@ -43,7 +43,7 @@ tabs:
               en: Drafts
             status: draft
             create: default
-            info: "/{{ page.slug }}"
+            info: '/{{ page.slug }}'
             image:
               back: white
               cover: true

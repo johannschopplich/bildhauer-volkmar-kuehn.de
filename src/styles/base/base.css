@@ -8,8 +8,8 @@
         (var(--un-fluid-max-width) - var(--un-fluid-min-width))
     );
 
-    --un-font-family-normal: "Jost", ui-sans-serif, system-ui, sans-serif;
-    --un-font-family-heading: "Silverknife", ui-serif, serif;
+    --un-font-family-normal: 'Jost', ui-sans-serif, system-ui, sans-serif;
+    --un-font-family-heading: 'Silverknife', ui-serif, serif;
     --un-line-height-normal: 1.6;
     --un-line-height-heading: 1.25;
 
@@ -60,7 +60,7 @@
   }
 
   :root:not([data-theme]),
-  [data-theme="light"] {
+  [data-theme='light'] {
     --un-color-contrast-lowest: var(--tw-color-stone-100);
     --un-color-contrast-lower: var(--tw-color-stone-200);
     --un-color-contrast-low: var(--tw-color-stone-300);
@@ -76,7 +76,7 @@
     --un-color-link: var(--un-color-text);
   }
 
-  [data-theme="dark"] {
+  [data-theme='dark'] {
     --un-color-contrast-lowest: var(--tw-color-stone-800);
     --un-color-contrast-lower: var(--tw-color-stone-700);
     --un-color-contrast-low: var(--tw-color-stone-600);
@@ -116,10 +116,7 @@
     min-width: calc(1px * var(--un-fluid-min-width));
     font-size: calc(
       ((var(--un-fluid-min-font-size, 16) / 16) * 1rem) +
-        (
-          var(--un-fluid-max-font-size, 18) - var(--un-fluid-min-font-size, 16)
-        ) *
-        var(--un-fluid-bp)
+        (var(--un-fluid-max-font-size, 18) - var(--un-fluid-min-font-size, 16)) * var(--un-fluid-bp)
     );
     background-color: var(--un-color-background, white);
     background-image:
@@ -158,7 +155,7 @@
   }
 
   /* A skip-link target such as `main` takes focus without being a control. */
-  [tabindex="-1"]:focus-visible {
+  [tabindex='-1']:focus-visible {
     outline: none;
   }
 
