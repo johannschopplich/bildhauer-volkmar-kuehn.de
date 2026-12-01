@@ -3,7 +3,7 @@
   "private": true,
   "packageManager": "pnpm@12.16.1",
   "scripts": {
-    "dev": "rm -rf public/dist && mprocs",
+    "dev": "rm -rf public/dist && dekit up && dekit attach",
     "build": "unocss && vite build",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
@@ -13,6 +13,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^9.1.0",
+    "@dekit/cli": "^0.10.3",
     "@types/node": "^26.0.1",
     "@unocss/cli": "^66.12.0",
     "@unocss/core": "^66.12.0",
@@ -21,7 +22,6 @@
     "culori": "^4.0.2",
     "eslint": "^10.6.0",
     "medium-zoom": "^1.1.0",
-    "mprocs": "^0.9.6",
     "oxfmt": "^0.80.0",
     "postcss": "^8.5.15",
     "postcss-custom-media": "^12.0.1",
