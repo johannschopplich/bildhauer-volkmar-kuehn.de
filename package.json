@@ -3,8 +3,9 @@
   "private": true,
   "packageManager": "pnpm@12.16.1",
   "scripts": {
-    "dev": "rm -rf public/dist && dekit up && dekit attach",
-    "build": "unocss && vite build",
+    "dev": "rm -rf public/dist && pnpm run inline && dekit up && dekit attach",
+    "inline": "mkdir -p public/dist/inline && cp node_modules/unlazy/dist/unlazy.inline-decoder.iife.js public/dist/inline/",
+    "build": "unocss && vite build && pnpm run inline",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "oxfmt",

@@ -15,9 +15,11 @@ if ($block->location() === 'web') {
   if ($alt->isEmpty()) $alt = $image->alt();
   if ($caption->isEmpty()) $caption = $image->caption();
 
-  $img = Html::img(
-    $image->thumbhashUri(),
+  $img = Html::tag(
+    'img',
+    '',
     [
+      'data-thumbhash' => $image->thumbhash(),
       'loading' => 'lazy',
       'data-srcset' => $image->srcset(),
       'data-sizes' => 'auto',

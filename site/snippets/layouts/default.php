@@ -10,6 +10,7 @@
 <head>
 
   <meta charset="utf-8">
+  <script><?= asset('dist/inline/unlazy.inline-decoder.iife.js')->read() ?></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title><?= $page->customTitle()->or($page->title() . ' – ' . $site->title()) ?></title>
