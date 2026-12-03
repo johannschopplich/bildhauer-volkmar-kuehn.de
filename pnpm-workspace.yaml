@@ -2,5 +2,9 @@ allowBuilds:
   '@parcel/watcher': true
   esbuild: true
 
+minimumReleaseAgeExclude:
+  - unlazy@3.1.0
+minimumReleaseAgeExcludePrune: true
+
 shellEmulator: true
 trustPolicy: no-downgrade
