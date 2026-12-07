@@ -18,7 +18,7 @@ Shortly before Easter 2023, Dad asked me to build a small website for him: "Just
 
 ## How It's Built
 
-- [Kirby 5](https://getkirby.com) – flat-file CMS; content lives under `storage/`, separate from the `public/` webroot
+- [Kirby 6](https://getkirby.com) – flat-file CMS; content lives under `storage/`, separate from the `public/` webroot
 - [Vite](https://vite.dev) + [UnoCSS](https://unocss.dev) (preset-wind4) + TypeScript – styling and frontend build
 - [kirby-helpers](https://github.com/johannschopplich/kirby-helpers) – meta, robots.txt, sitemap and a schema.org graph linking Wikipedia, Wikidata and GND
 

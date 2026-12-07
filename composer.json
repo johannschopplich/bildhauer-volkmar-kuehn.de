@@ -1,8 +1,8 @@
 {
   "require": {
-    "getkirby/cms": "^5",
+    "getkirby/cms": "^6",
     "johannschopplich/kirby-helpers": "^7",
-    "tobimori/kirby-thumbhash": "^3"
+    "tobimori/kirby-thumbhash": "^3.1"
   },
   "scripts": {
     "start": [
