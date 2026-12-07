@@ -25,7 +25,7 @@ tabs:
                 label:
                   de: Galerie
                   en: Gallery
-                type: files
+                type: filepicker
                 query: page.files.template("image")
                 uploads:
                   template: image

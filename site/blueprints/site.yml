@@ -54,7 +54,7 @@ tabs:
                 label:
                   de: Fußzeilenlinks
                   en: Footer Pages
-                type: pages
+                type: pagepicker
 
   seo:
     label: SEO
