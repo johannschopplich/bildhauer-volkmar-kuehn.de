@@ -1,6 +1,6 @@
 <?php /** @var \Kirby\Cms\Block $block */ ?>
 <blockquote>
-  <?= $block->text()->permalinksToUrls() ?>
+  <p><?= $block->text()->permalinksToUrls() ?></p>
   <?php if ($block->citation()->isNotEmpty()): ?>
     <footer>
       <?= $block->citation()->permalinksToUrls() ?>
