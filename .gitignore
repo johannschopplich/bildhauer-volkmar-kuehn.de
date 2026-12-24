@@ -24,7 +24,6 @@ site/plugins/*
 !site/plugins/.gitkeep
 
 # Build assets
-public/assets/dev
 public/assets/fonts/web
 public/dist
 src/styles/uno.css

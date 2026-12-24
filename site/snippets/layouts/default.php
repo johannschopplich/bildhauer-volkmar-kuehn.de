@@ -24,12 +24,8 @@
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
 
-  <?php if (vite()->isDev()) : ?>
-    <?= css('assets/dev/index.css?v=' . time(), ['id' => 'vite-dev-css']) ?>
-  <?php endif ?>
-
+  <?= vite()->css('styles/main.css') ?>
   <?= vite()->js('main.ts') ?>
-  <?= vite()->css('main.ts') ?>
 
   <?= css('assets/fonts/Silverknife.css') ?>
 

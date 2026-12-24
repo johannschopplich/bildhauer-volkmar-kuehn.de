@@ -1,5 +1,4 @@
 import { getRootFontSize, isBelow } from '../utils'
-import 'medium-zoom/dist/style.css'
 
 export async function install() {
   const elements = [...document.querySelectorAll<HTMLElement>('[data-zoomable]')]
