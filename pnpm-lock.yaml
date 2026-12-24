@@ -197,18 +197,12 @@ importers:
       '@unocss/cli':
         specifier: ^66.14.0
         version: 66.14.0
-      '@unocss/core':
-        specifier: ^66.14.0
-        version: 66.14.0
       '@unocss/preset-web-fonts':
         specifier: ^66.14.0
         version: 66.14.0
       '@unocss/preset-wind4':
         specifier: ^66.14.0
         version: 66.14.0
-      culori:
-        specifier: ^4.0.2
-        version: 4.0.2
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)
@@ -1221,10 +1215,6 @@ packages:
   css-tree@3.2.1:
     resolution: {integrity: sha512-X7sjQzceUhu1u7Y/ylrRZFU2FS6LRiFVp6rKLPg23y3x3c3DOKAwuXGDp+PAGjh6CSnCjYeAul8pcT8bAl+lSA==}
     engines: {node: ^10 || ^12.20.0 || ^14.13.0 || >=15.0.0}
-
-  culori@4.0.2:
-    resolution: {integrity: sha512-1+BhOB8ahCn4O0cep0Sh2l9KCOfOdY+BXJnKMHFFzDEouSr/el18QwXEMRlOj9UY5nCeA8UN3a/82rUWRBeyBw==}
-    engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -3320,8 +3310,6 @@ snapshots:
     dependencies:
       mdn-data: 2.27.1
       source-map-js: 1.3.0
-
-  culori@4.0.2: {}
 
   debug@4.4.3:
     dependencies:
