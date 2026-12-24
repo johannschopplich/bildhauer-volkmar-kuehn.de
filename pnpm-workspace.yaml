@@ -1,6 +1,6 @@
-minimumReleaseAgeExclude:
-  - unlazy@3.1.0
 minimumReleaseAgeExcludePrune: true
 
-shellEmulator: true
+minimumReleaseAgeExclude:
+  - unlazy@3.1.0
 trustPolicy: no-downgrade
+shellEmulator: true
