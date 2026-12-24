@@ -122,16 +122,16 @@
         },
         {
             "name": "composer/semver",
-            "version": "3.6.0",
+            "version": "3.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/semver.git",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf"
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/semver/zipball/d92543b7ede9c4ec6b59853cefb061e39866d2cf",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf",
+                "url": "https://api.github.com/repos/composer/semver/zipball/b3f93f75858c53e9f064d1eacc6a8a00949ea643",
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643",
                 "shasum": ""
             },
             "require": {
@@ -183,7 +183,7 @@
             "support": {
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/semver/issues",
-                "source": "https://github.com/composer/semver/tree/3.6.0"
+                "source": "https://github.com/composer/semver/tree/3.6.2"
             },
             "funding": [
                 {
@@ -195,8 +195,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-29T09:13:34+00:00",
-            "published-time": "2026-10-29T09:14:11+00:00"
+            "time": "2026-12-15T21:34:37+00:00",
+            "published-time": "2026-12-15T21:35:17+00:00"
         },
         {
             "name": "erusev/parsedown",
@@ -319,16 +319,16 @@
         },
         {
             "name": "filp/whoops",
-            "version": "2.19.4",
+            "version": "2.19.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filp/whoops.git",
-                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb"
+                "reference": "02574d08703aa9999b33dd91e847804fd149167a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filp/whoops/zipball/288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
-                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
+                "url": "https://api.github.com/repos/filp/whoops/zipball/02574d08703aa9999b33dd91e847804fd149167a",
+                "reference": "02574d08703aa9999b33dd91e847804fd149167a",
                 "shasum": ""
             },
             "require": {
@@ -378,7 +378,7 @@
             ],
             "support": {
                 "issues": "https://github.com/filp/whoops/issues",
-                "source": "https://github.com/filp/whoops/tree/2.19.4"
+                "source": "https://github.com/filp/whoops/tree/2.19.5"
             },
             "funding": [
                 {
@@ -386,21 +386,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T01:02:35+00:00",
-            "published-time": "2026-12-04T01:15:19+00:00"
+            "time": "2026-12-14T00:10:13+00:00",
+            "published-time": "2026-12-14T00:10:49+00:00"
         },
         {
             "name": "getkirby/cms",
-            "version": "6.0.1",
+            "version": "6.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/getkirby/kirby.git",
-                "reference": "8ebc7024f847ab0358b376c2feadbb0bf973c9ad"
+                "reference": "f9f66c35c5853b1d015f2c571be80d20be842fc4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/getkirby/kirby/zipball/8ebc7024f847ab0358b376c2feadbb0bf973c9ad",
-                "reference": "8ebc7024f847ab0358b376c2feadbb0bf973c9ad",
+                "url": "https://api.github.com/repos/getkirby/kirby/zipball/f9f66c35c5853b1d015f2c571be80d20be842fc4",
+                "reference": "f9f66c35c5853b1d015f2c571be80d20be842fc4",
                 "shasum": ""
             },
             "require": {
@@ -420,15 +420,15 @@
                 "ext-mbstring": "*",
                 "ext-openssl": "*",
                 "ext-simplexml": "*",
-                "filp/whoops": "^2.19.3",
+                "filp/whoops": "^2.19.4",
                 "getkirby/composer-installer": "^1.2.1",
                 "laminas/laminas-escaper": "^2.19.0",
                 "lbuchs/webauthn": "^2.2",
                 "michelf/php-smartypants": "^1.8.1",
                 "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
-                "phpmailer/phpmailer": "^7.3.0",
+                "phpmailer/phpmailer": "^7.5.0",
                 "symfony/polyfill-intl-idn": "^1.43.0",
-                "symfony/polyfill-mbstring": "^1.43.3",
+                "symfony/polyfill-mbstring": "^1.44.1",
                 "symfony/yaml": "^7.4.25"
             },
             "suggest": {
@@ -487,8 +487,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-01T14:59:44+00:00",
-            "published-time": "2026-12-01T15:03:22+00:00"
+            "time": "2026-12-22T18:21:38+00:00",
+            "published-time": "2026-12-22T18:22:11+00:00"
         },
         {
             "name": "getkirby/composer-installer",
@@ -603,16 +603,16 @@
         },
         {
             "name": "johannschopplich/kirby-helpers",
-            "version": "7.4.0",
+            "version": "7.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johannschopplich/kirby-helpers.git",
-                "reference": "b246c5aef015a4a9eab654d82542823ec0d03ca2"
+                "reference": "515b87225a06df9c06f5ad4bb0ec9bc4469cecee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johannschopplich/kirby-helpers/zipball/b246c5aef015a4a9eab654d82542823ec0d03ca2",
-                "reference": "b246c5aef015a4a9eab654d82542823ec0d03ca2",
+                "url": "https://api.github.com/repos/johannschopplich/kirby-helpers/zipball/515b87225a06df9c06f5ad4bb0ec9bc4469cecee",
+                "reference": "515b87225a06df9c06f5ad4bb0ec9bc4469cecee",
                 "shasum": ""
             },
             "require": {
@@ -664,7 +664,7 @@
             ],
             "support": {
                 "issues": "https://github.com/johannschopplich/kirby-helpers/issues",
-                "source": "https://github.com/johannschopplich/kirby-helpers/tree/v7.4.0"
+                "source": "https://github.com/johannschopplich/kirby-helpers/tree/v7.5.0"
             },
             "funding": [
                 {
@@ -672,8 +672,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-07T10:06:27+00:00",
-            "published-time": "2026-12-07T10:06:54+00:00"
+            "time": "2026-12-24T07:55:29+00:00",
+            "published-time": "2026-12-24T07:58:22+00:00"
         },
         {
             "name": "laminas/laminas-escaper",
@@ -1613,16 +1613,16 @@
         },
         {
             "name": "symfony/yaml",
-            "version": "v7.4.25",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "539dd469c25466d7225d6cadac1795201c9cf454"
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/539dd469c25466d7225d6cadac1795201c9cf454",
-                "reference": "539dd469c25466d7225d6cadac1795201c9cf454",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
                 "shasum": ""
             },
             "require": {
@@ -1665,7 +1665,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v7.4.25"
+                "source": "https://github.com/symfony/yaml/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -1685,8 +1685,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T13:07:44+00:00",
-            "published-time": "2026-11-27T14:41:42+00:00"
+            "time": "2026-12-16T07:48:08+00:00",
+            "published-time": "2026-12-16T08:31:21+00:00"
         },
         {
             "name": "tobimori/kirby-thumbhash",
