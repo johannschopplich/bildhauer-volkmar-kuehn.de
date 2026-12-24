@@ -1,10 +1,10 @@
 @layer components {
   .prose {
-    & :where(figure:not(:first-child)) {
+    & :where(figure:not(:has(> blockquote)):not(:first-child)) {
       margin-top: calc(2 * var(--un-prose-space-y, 1rem));
     }
 
-    & :where(figure:not(:last-child)) {
+    & :where(figure:not(:has(> blockquote)):not(:last-child)) {
       margin-bottom: calc(2 * var(--un-prose-space-y, 1rem));
     }
 
@@ -34,7 +34,7 @@
       font-size: var(--un-text-lg);
     }
 
-    & :where(figure) {
+    & :where(figure:not(:has(> blockquote))) {
       text-align: center;
       margin-inline: -1.125rem;
 
@@ -88,7 +88,7 @@
       }
     }
 
-    & :where(figcaption) {
+    & :where(figcaption:not(blockquote + *)) {
       font-size: 0.75em;
       padding-inline: 0.5rem;
       color: var(--un-color-contrast-medium);

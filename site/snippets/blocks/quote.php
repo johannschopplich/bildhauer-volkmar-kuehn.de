@@ -1,9 +1,11 @@
 <?php /** @var \Kirby\Cms\Block $block */ ?>
-<blockquote>
-  <p><?= $block->text()->permalinksToUrls() ?></p>
+<figure>
+  <blockquote>
+    <p><?= $block->text()->permalinksToUrls() ?></p>
+  </blockquote>
   <?php if ($block->citation()->isNotEmpty()): ?>
-    <footer>
+    <figcaption>
       <?= $block->citation()->permalinksToUrls() ?>
-    </footer>
+    </figcaption>
   <?php endif ?>
-</blockquote>
+</figure>
