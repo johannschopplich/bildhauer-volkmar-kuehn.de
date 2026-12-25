@@ -8,6 +8,7 @@ class BurgerMenu extends HTMLElement {
   private trigger?: HTMLElement
   private panel?: HTMLElement
   private main?: HTMLElement
+  private siteTitle?: HTMLElement | null
 
   get status() {
     return this._status
@@ -33,6 +34,7 @@ class BurgerMenu extends HTMLElement {
     this.trigger = this.querySelector<HTMLElement>('[data-element="navigation-trigger"]')!
     this.panel = document.querySelector<HTMLElement>('[data-element="navigation-panel"]')!
     this.main = document.querySelector<HTMLElement>('main')!
+    this.siteTitle = document.querySelector<HTMLElement>('[data-element="site-title"]')
 
     if (!this.trigger || !this.panel || !this.main) return
 
@@ -93,8 +95,10 @@ class BurgerMenu extends HTMLElement {
     // focus and pointer events above the mobile breakpoint.
     this.panel.inert = !isOpen && this._enabled
     this.main.inert = isOpen && this._enabled
+    if (this.siteTitle) this.siteTitle.inert = isOpen && this._enabled
 
     this.panel.classList.toggle('is-open', isOpen)
+    if (isOpen) this.panel.scrollTop = 0
   }
 }
 
