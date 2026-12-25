@@ -119,13 +119,6 @@ export default defineConfig<Theme>({
         'hyphenate-limit-zone': '10%',
       },
     ],
-    [
-      'animate-scale',
-      {
-        transform:
-          'translateY(calc(1rem * var(--scrollY, 0))) scale(calc(1 + var(--scrollY, 0) * 0.05))',
-      },
-    ],
   ],
   safelist: ['sr-only', 'invisible'],
   preflights: [

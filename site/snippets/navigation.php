@@ -45,7 +45,7 @@
       </div>
 
       <div class="hidden md:block">
-        <div class="animate-scale origin-bottom lg:max-w-[65%] lg:mx-auto">
+        <div class="lg:max-w-[65%] lg:mx-auto">
           <div class="w-full mb-[-1px] children:h-full children:w-full">
             <?= asset('assets/images/logo-footer.svg')->read() ?>
           </div>

@@ -15,7 +15,7 @@ scripts/sync-content.sh --upload   # dry run; --apply rsyncs storage/content (no
 
 ## Conventions
 
-- UnoCSS class order: shortcuts/marker utilities (`hyphenate`, `animate-scale`,
+- UnoCSS class order: shortcuts/marker utilities (`hyphenate`,
   …) → `[--var:…]` assignments → position/layout → display/flex/grid → spacing →
   sizing → typography → colors/background → border → effects/transitions →
   `after:`/`before:` block → state variants → breakpoint block last. Everything
