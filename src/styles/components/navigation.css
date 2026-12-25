@@ -8,6 +8,8 @@
     width: 30px;
     height: 1px;
     background: currentColor;
+    /* Forced colors would paint the bars in the page color. */
+    forced-color-adjust: preserve-parent-color;
     border: 0 solid currentColor;
     margin-left: -15px;
     transition: transform 250ms ease;

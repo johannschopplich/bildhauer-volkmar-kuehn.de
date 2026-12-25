@@ -147,6 +147,8 @@ export default defineConfig<Theme>({
         height: '1.25em',
         width: '1.25em',
         'vertical-align': 'text-bottom',
+        // Forced colors would paint the icon's background in the page color.
+        'forced-color-adjust': 'preserve-parent-color',
       },
     }),
     presetWebFonts({
