@@ -1,5 +1,4 @@
 import { breakpoints } from '../breakpoints.ts'
-import { onClickOutside, scrollLock } from '../utils'
 
 type BurgerStatus = 'open' | 'closed'
 
@@ -8,10 +7,8 @@ class BurgerMenu extends HTMLElement {
   private _enabled = false
   private trigger?: HTMLElement
   private panel?: HTMLElement
-  private lock?: () => void
-  private unlock?: () => void
+  private main?: HTMLElement
   private mediaQuery?: MediaQueryList
-  private stopClickOutside?: () => void
   private boundOnKeyDown = this.onKeyDown.bind(this)
   private boundOnMediaChange = this.onMediaChange.bind(this)
 
@@ -38,12 +35,9 @@ class BurgerMenu extends HTMLElement {
   connectedCallback() {
     this.trigger = this.querySelector<HTMLElement>('[data-element="navigation-trigger"]')!
     this.panel = document.querySelector<HTMLElement>('[data-element="navigation-panel"]')!
+    this.main = document.querySelector<HTMLElement>('main')!
 
-    if (!this.trigger || !this.panel) return
-
-    const { lock, unlock } = scrollLock(document.documentElement)
-    this.lock = lock
-    this.unlock = unlock
+    if (!this.trigger || !this.panel || !this.main) return
 
     this.update()
 
@@ -55,13 +49,13 @@ class BurgerMenu extends HTMLElement {
 
     document.addEventListener('keydown', this.boundOnKeyDown)
 
-    this.stopClickOutside = onClickOutside(
-      document.querySelector<HTMLElement>('[data-element="navigation-content"]')!,
-      () => {
-        this.toggle('closed')
-      },
-      { ignore: ['[data-element="navigation-trigger"]'] },
-    )
+    // The open panel covers the page, so the sidebar gets every click beside the
+    // links, and the skip link finds `main` focusable again.
+    const content = this.panel.querySelector('[data-element="navigation-content"]')
+    this.closest('#sidebar')?.addEventListener('click', (event) => {
+      const target = event.target as Element
+      if (!this.contains(target) && !content?.contains(target)) this.toggle('closed')
+    })
 
     this.mediaQuery = window.matchMedia(`(width < ${breakpoints.md}px)`)
     this.enabled = this.mediaQuery.matches
@@ -71,7 +65,6 @@ class BurgerMenu extends HTMLElement {
   disconnectedCallback() {
     document.removeEventListener('keydown', this.boundOnKeyDown)
     this.mediaQuery?.removeEventListener('change', this.boundOnMediaChange)
-    this.stopClickOutside?.()
   }
 
   toggle(forcedStatus?: BurgerStatus) {
@@ -86,11 +79,13 @@ class BurgerMenu extends HTMLElement {
   }
 
   private onMediaChange(event: MediaQueryListEvent) {
+    // A menu left open would show up again once the viewport narrows.
+    if (!event.matches) this.toggle('closed')
     this.enabled = event.matches
   }
 
   private update() {
-    if (!this.trigger || !this.panel) return
+    if (!this.trigger || !this.panel || !this.main) return
 
     const isOpen = this._status === 'open'
 
@@ -103,13 +98,10 @@ class BurgerMenu extends HTMLElement {
     // Mark the panel inert only while the burger menu is enabled, so it keeps
     // focus and pointer events above the mobile breakpoint.
     this.panel.inert = !isOpen && this._enabled
+    // Tab would move on to controls behind the open panel.
+    this.main.inert = isOpen && this._enabled
 
     this.panel.classList.toggle('is-open', isOpen)
-    if (isOpen && this._enabled) {
-      this.lock?.()
-    } else {
-      this.unlock?.()
-    }
   }
 }
 

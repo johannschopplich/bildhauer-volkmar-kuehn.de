@@ -83,6 +83,12 @@
     }
   }
 
+  html:has(.navigation-panel.is-open) {
+    @media (--below-md) {
+      overflow: hidden;
+    }
+  }
+
   .navigation-link {
     width: 100%;
     display: block;
