@@ -11,6 +11,7 @@ class BurgerMenu extends HTMLElement {
   private mediaQuery?: MediaQueryList
   private boundOnKeyDown = this.onKeyDown.bind(this)
   private boundOnMediaChange = this.onMediaChange.bind(this)
+  private boundOnPageHide = () => this.toggle('closed')
 
   get status() {
     return this._status
@@ -48,6 +49,8 @@ class BurgerMenu extends HTMLElement {
     })
 
     document.addEventListener('keydown', this.boundOnKeyDown)
+    // Going back would otherwise restore the page with the menu open.
+    window.addEventListener('pagehide', this.boundOnPageHide)
 
     // The open panel covers the page, so the sidebar gets every click beside the
     // links, and the skip link finds `main` focusable again.
@@ -64,6 +67,7 @@ class BurgerMenu extends HTMLElement {
 
   disconnectedCallback() {
     document.removeEventListener('keydown', this.boundOnKeyDown)
+    window.removeEventListener('pagehide', this.boundOnPageHide)
     this.mediaQuery?.removeEventListener('change', this.boundOnMediaChange)
   }
 
@@ -98,7 +102,6 @@ class BurgerMenu extends HTMLElement {
     // Mark the panel inert only while the burger menu is enabled, so it keeps
     // focus and pointer events above the mobile breakpoint.
     this.panel.inert = !isOpen && this._enabled
-    // Tab would move on to controls behind the open panel.
     this.main.inert = isOpen && this._enabled
 
     this.panel.classList.toggle('is-open', isOpen)
