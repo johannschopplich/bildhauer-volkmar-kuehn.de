@@ -8,10 +8,6 @@ class BurgerMenu extends HTMLElement {
   private trigger?: HTMLElement
   private panel?: HTMLElement
   private main?: HTMLElement
-  private mediaQuery?: MediaQueryList
-  private boundOnKeyDown = this.onKeyDown.bind(this)
-  private boundOnMediaChange = this.onMediaChange.bind(this)
-  private boundOnPageHide = () => this.toggle('closed')
 
   get status() {
     return this._status
@@ -48,9 +44,9 @@ class BurgerMenu extends HTMLElement {
       this.toggle()
     })
 
-    document.addEventListener('keydown', this.boundOnKeyDown)
+    document.addEventListener('keydown', (event) => this.onKeyDown(event))
     // Going back would otherwise restore the page with the menu open.
-    window.addEventListener('pagehide', this.boundOnPageHide)
+    window.addEventListener('pagehide', () => this.toggle('closed'))
 
     // The open panel covers the page, so the sidebar gets every click beside the
     // links, and the skip link finds `main` focusable again.
@@ -60,15 +56,9 @@ class BurgerMenu extends HTMLElement {
       if (!this.contains(target) && !content?.contains(target)) this.toggle('closed')
     })
 
-    this.mediaQuery = window.matchMedia(`(width < ${breakpoints.md}px)`)
-    this.enabled = this.mediaQuery.matches
-    this.mediaQuery.addEventListener('change', this.boundOnMediaChange)
-  }
-
-  disconnectedCallback() {
-    document.removeEventListener('keydown', this.boundOnKeyDown)
-    window.removeEventListener('pagehide', this.boundOnPageHide)
-    this.mediaQuery?.removeEventListener('change', this.boundOnMediaChange)
+    const mediaQuery = window.matchMedia(`(width < ${breakpoints.md}px)`)
+    this.enabled = mediaQuery.matches
+    mediaQuery.addEventListener('change', (event) => this.onMediaChange(event))
   }
 
   toggle(forcedStatus?: BurgerStatus) {
