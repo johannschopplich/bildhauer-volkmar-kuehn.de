@@ -97,21 +97,6 @@
     background-color: var(--un-color-background);
   }
 
-  #sidebar {
-    background-color: var(--un-color-background);
-
-    @media (--below-md) {
-      --un-color-primary-accent: var(--un-color-accent-700);
-    }
-
-    @media (--md) {
-      --un-color-background: var(--un-color-primary-700);
-      --un-color-text: white;
-      --un-color-primary-accent: var(--un-color-primary-200);
-      --un-color-link: var(--un-color-text);
-    }
-  }
-
   html {
     min-width: calc(1px * var(--un-fluid-min-width));
     font-size: calc(

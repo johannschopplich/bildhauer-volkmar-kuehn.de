@@ -33,7 +33,14 @@
 
 <body class="min-h-[100svh] grid grid-rows-[auto_1fr] children:min-w-0 md:grid-rows-none md:grid-cols-[1fr_2fr]" data-template="<?= $page->intendedTemplate()->name() ?>">
 
-  <aside id="sidebar">
+  <aside
+    id="sidebar"
+    class="
+      bg-theme-background
+      max-md:[--un-color-primary-accent:var(--un-color-accent-700)]
+      md:[--un-color-background:var(--un-color-primary-700)] md:[--un-color-text:white] md:[--un-color-primary-accent:var(--un-color-primary-200)] md:[--un-color-link:var(--un-color-text)]
+    "
+  >
     <a href="#main" class="absolute top-4 left-4 z-40 px-3 py-2 text-white bg-primary-500 hover:bg-primary-700 not-focus:sr-only">Zum Inhalt springen</a>
     <?php snippet('navigation') ?>
   </aside>
