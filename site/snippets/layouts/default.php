@@ -34,7 +34,7 @@
 <body class="min-h-[100svh] grid grid-rows-[auto_1fr] children:min-w-0 md:grid-rows-none md:grid-cols-[1fr_2fr]" data-template="<?= $page->intendedTemplate()->name() ?>">
 
   <aside id="sidebar">
-    <a href="#main" class="skip-link">Zum Inhalt springen</a>
+    <a href="#main" class="absolute top-4 left-4 z-40 px-3 py-2 text-white bg-primary-500 hover:bg-primary-700 not-focus:sr-only">Zum Inhalt springen</a>
     <?php snippet('navigation') ?>
   </aside>
 

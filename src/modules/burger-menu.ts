@@ -85,9 +85,6 @@ class BurgerMenu extends HTMLElement {
 
     const isOpen = this._status === 'open'
 
-    this.setAttribute('status', this._status)
-    this.setAttribute('enabled', this._enabled ? 'true' : 'false')
-
     this.trigger.setAttribute('aria-expanded', String(isOpen))
     this.trigger.setAttribute('aria-label', isOpen ? 'Menü schließen' : 'Menü öffnen')
 
