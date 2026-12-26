@@ -8,7 +8,7 @@
 $barClass = 'absolute top-1/2 left-1/2 -ml-[15px] w-[30px] h-px bg-current -translate-y-1/2 [transition:translate_250ms_ease,rotate_250ms_ease] [forced-color-adjust:preserve-parent-color] group-aria-expanded:translate-y-0 motion-reduce:transition-none';
 
 ?>
-<div class="px-lg py-xs md:sticky md:h-[100svh] md:top-0 md:left-0 md:grid md:grid-rows-[auto_1fr] md:p-0 md:overflow-hidden md:bg-[url(/assets/images/bg-grain-dark.png)] md:bg-size-$size" style="--size: 350px auto">
+<div class="px-lg py-xs md:sticky md:h-[100svh] md:top-0 md:left-0 md:grid md:grid-rows-[auto_1fr] md:p-0 md:overflow-hidden md:bg-[url(/assets/images/bg-grain-dark.png)] md:bg-[length:350px_auto]">
   <div class="flex justify-between items-center md:border-b md:border-white md:ml-3xl md:py-3xl md:pr-3xl lg:items-start">
     <a href="<?= $site->url() ?>" class="block font-heading leading-heading text-size-xl md:text-size-3xl" data-element="site-title"<?php e($page->isHomePage(), ' aria-current="page"') ?>>
       <?= $site->title()->escape() ?>
